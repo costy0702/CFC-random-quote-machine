@@ -1,0 +1,54 @@
+.background{
+  margin:0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#quote-box{
+  width: 450px;
+  margin: 0 auto;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem;
+  text-align: left;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(62, 3, 129, 0.1);
+}
+
+.quote-content {
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  margin: 10px;
+  align-items: center;
+  color: rgba(11, 209, 44, 0.87);
+}
+
+#author{
+  text-align: right;
+  align-self: flex-end;
+}
+
+p{
+  font-size:1.125rem;
+}
+
+button,
+a{
+  border-radius: 10px;
+  border: 1px solid transparent;
+  padding: 0.5rem 1rem;
+  width: fit-content;
+  font-weight: 500;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  font-family:inherit;
+  color: white;
+  font-size:1em;
+}
